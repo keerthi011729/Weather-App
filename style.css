@@ -1,0 +1,129 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(145deg, #89f7fe, #66a6ff,
+ #7f00ff, #00dbde);
+ background-size: 400% 400%;
+  animation: gradientShift 15s ease infinite;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+   margin: 0;
+  padding: 0;
+}
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+.weather-card {
+  background-color: rgba(225, 225, 225, 0.85);
+  padding: 30px;
+  border-radius: 15px;
+  width: 50%;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+}
+.weather-card h1 {
+  display: block;
+  font-size: 2em;
+  margin-block-start: 0.67em;
+  margin-block-end: 0.67em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  font-weight: bold;
+  unicode-bidi: isolate;
+}
+.input {
+  width: 80%;
+  padding: 10px 15px;
+  border: 2px solid #4facfe;
+  border-radius: 25px;
+  font-size: 16px;
+  outline: none;
+  transition: border 0.3s ease;
+}
+.input:focus {
+  border-color: #00f2fe;
+}
+.SearchBtn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  background-color: #4facfe;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.SearchBtn:hover {
+  background-color: #00f2fe;
+  transform: translateY(-2px);
+}
+.SearchBtn:active {
+  transform: translateY(0);
+}
+.loader {
+  display: none;
+  margin-top: 15px;
+  font-size: 16px;
+  color: #555;
+}
+.weatherResults {
+  margin-top: 20px;
+}
+
+.weatherResults div {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: #333;
+}
+.error{
+    color: red;
+    font-weight: bold;
+}
+.icon {
+  height: 30px;
+  width: 30px;
+  position: absolute;
+  margin-top: -110px;
+  margin-left: 360px;
+}
+img {
+  overflow-clip-margin: content-box;
+  overflow: clip;
+}
+.SearchBtn {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  background-color: #4facfe;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+@media (max-width: 480px) {
+  .weather-container {
+    padding: 20px;
+  }
+  .input {
+    width:100%;
+}
+}
